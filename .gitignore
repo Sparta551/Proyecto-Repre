@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Resultados generados por el notebook
+resultados_partidas.csv
+resultados_turno.csv
+resumen_agentes.csv
+
+# Informe (no forma parte del repositorio)
+informe.*
+algoritmos_implementados.tex
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

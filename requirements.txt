@@ -1,0 +1,15 @@
+# Magic Chess - dependencias (Python 3.14)
+# Instalar con:  pip install -r requirements.txt
+#
+# El ambiente (magic_chess_env.py), los agentes (agentes.py) y utils.py solo
+# usan la biblioteca estándar de Python.
+
+# Interfaz gráfica (magic_chess_gui.py). Se importa como "import pygame".
+pygame-ce>=2.5
+
+# Notebook de comparación (comparacion_agentes.ipynb)
+numpy>=2.3
+pandas>=2.3
+matplotlib>=3.10
+notebook>=7.0
+ipykernel>=6.29
