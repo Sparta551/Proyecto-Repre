@@ -1,25 +1,3 @@
-"""
-utils.py
-========
-
-Utilidades compartidas del proyecto *Magic Chess*.
-
-Este módulo NO depende de ninguna librería gráfica: lo pueden importar tanto
-el ambiente (``magic_chess_env.py``) como la interfaz (``magic_chess_gui.py``),
-los algoritmos de búsqueda y el notebook.
-
-Contenido
----------
-1. Elementos y tabla de ventajas (agua > fuego > planta > agua).
-2. Constantes de combate: poder por nivel, combinación, sinergia y ventaja.
-3. Economía: bonificación por ahorro.
-4. Generador de números aleatorios reproducible.
-5. Herramientas de medición para los algoritmos (cronómetro y métricas).
-6. Historial de estados para reproducir / retroceder una partida.
-7. Paleta de colores y funciones de formato usadas por la GUI.
-8. Política aleatoria de referencia (sirve para probar el ambiente).
-"""
-
 from __future__ import annotations
 
 import random
@@ -120,12 +98,7 @@ def calcular_bono_ahorro(oro: int, umbral: int = 6, bono: int = 1) -> int:
 # 4. Aleatoriedad reproducible
 # ---------------------------------------------------------------------------
 def crear_rng(semilla: Optional[int] = None) -> random.Random:
-    """Crea un generador aleatorio independiente.
-
-    Usar un ``random.Random`` propio (y no el módulo ``random`` global) hace
-    que cada instancia del ambiente sea reproducible y que clonar el ambiente
-    para buscar no altere la partida original.
-    """
+    """Crea un generador aleatorio independiente."""
     return random.Random(semilla)
 
 
@@ -162,14 +135,7 @@ class MetricasBusqueda:
 
 
 class Cronometro:
-    """Gestor de contexto para medir tiempo de ejecución.
-
-    Ejemplo::
-
-        with Cronometro() as c:
-            algoritmo(env)
-        print(c.segundos)
-    """
+    """Gestor de contexto para medir tiempo de ejecución."""
 
     def __init__(self) -> None:
         self.inicio = 0.0
@@ -283,15 +249,6 @@ def formatear_poder(valor: float) -> str:
 # 8. Política aleatoria de referencia
 # ---------------------------------------------------------------------------
 class AgenteAleatorio:
-    """Agente que elige una acción legal al azar.
-
-    No es uno de los algoritmos del proyecto; sirve para probar el ambiente y
-    la GUI, y como línea base en los experimentos. Cualquier agente que se
-    conecte a la GUI solo necesita un método ``actuar(env, jugador)``.
-
-    ``prob_terminar`` controla qué tan rápido termina su turno, para que no
-    pase la ronda entera moviendo fichas.
-    """
 
     nombre = "Aleatorio"
 
