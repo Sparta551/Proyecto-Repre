@@ -15,14 +15,6 @@ resultados_partidas.csv
 resultados_turno.csv
 resumen_agentes.csv
 
-# Informe (no forma parte del repositorio)
-informe.*
-algoritmos_implementados.tex
-*.aux
-*.log
-*.out
-*.synctex.gz
-
 # Sistema operativo / editores
 .DS_Store
 Thumbs.db
